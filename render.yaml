@@ -3,7 +3,7 @@ services:
     name: new-api-qshuwnj
     runtime: docker
     branch: main
-    region: singapore
+    region: oregon
     plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
