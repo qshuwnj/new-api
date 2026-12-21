@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: new-api-qshuwnj
+    runtime: docker
+    repo: https://github.com/qshuwnj/new-api
+    branch: main
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    envVars:
+      - key: SQL_DSN
+        fromDatabase:
+          name: new-api-postgres
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SESSION_COOKIE_SECURE
+        value: "true"
+      - key: SESSION_COOKIE_TRUSTED_URL
+        value: https://new-api-qshuwnj.onrender.com
+      - key: DEFAULT_LANGUAGE
+        value: zh-CN
+      - key: TZ
+        value: Asia/Shanghai
