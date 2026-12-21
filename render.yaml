@@ -19,7 +19,7 @@ services:
       - key: SESSION_COOKIE_SECURE
         value: "true"
       - key: SESSION_COOKIE_TRUSTED_URL
-        value: https://new-api-qshuwnj.onrender.com
+        value: https://new-api-qshuwnj-zggi.onrender.com
       - key: DEFAULT_LANGUAGE
         value: zh-CN
       - key: TZ
