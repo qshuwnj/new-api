@@ -2,7 +2,6 @@ services:
   - type: web
     name: new-api-qshuwnj
     runtime: docker
-    repo: https://github.com/qshuwnj/new-api
     branch: main
     region: singapore
     plan: free
